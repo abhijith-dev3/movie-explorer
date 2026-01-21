@@ -32,7 +32,7 @@ h1 {
   box-shadow: 0 0 10px #00bfff;
 }
 
-/* Movie Grid */
+
 .movie-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
@@ -74,7 +74,7 @@ h1 {
   color: #aaa;
 }
 
-/* Error and loading */
+
 .loading {
   text-align: center;
   font-size: 18px;
@@ -84,4 +84,39 @@ h1 {
   text-align: center;
   color: #ff4c4c;
   font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .search-box {
+    width: 90%;
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+
+  .movie-card img {
+    height: 200px;
+  }
+
+  .movie-info h3 {
+    font-size: 14px;
+  }
+
+  .movie-info p {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .movie-grid {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 15px;
+  }
+
+  .movie-card img {
+    height: 160px;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
 }
